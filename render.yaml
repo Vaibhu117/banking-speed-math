@@ -3,7 +3,7 @@ services:
     name: banking-speed-math
     runtime: node
     plan: free
-    buildCommand: npm install && npm install --prefix server && npm install --prefix client && npm run build
+    buildCommand: npm install && npm install --prefix server && npm install --include=dev --prefix client && npm run build
     startCommand: npm start
     healthCheckPath: /api/health
     envVars:
